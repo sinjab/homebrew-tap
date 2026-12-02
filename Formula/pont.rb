@@ -1,8 +1,8 @@
 class Pont < Formula
   desc "WhatsApp from your terminal (born from whatsapp-cli, MIT, (c) Edd Mann)"
   homepage "https://github.com/sinjab/pont"
-  url "https://github.com/sinjab/pont/archive/refs/tags/v2.6.4.tar.gz"
-  sha256 "fb482824088ab5749e3b2a0253e3bbb67d2609bc76692076d073c347ffed69e6"
+  url "https://github.com/sinjab/pont/archive/refs/tags/v2.6.5.tar.gz"
+  sha256 "8baecbf57fbcb2f3e9d39a3f1547db36529f68f22895917d4e6af37fe7fe516e"
   license "MIT"
 
   depends_on "go" => :build
